@@ -1,2 +1,2 @@
-# python_project
-Python practice programs, coding exercises, and beginner projects. Learning Python step by step.
+Build an end-to-end supervised ML pipeline using KNN, logistic Regression and Naive Bayes to predict loan approval.
+Implemented Binary classification along with EDA , feature engineering & model evaluation(Precision , Recall,F1).
